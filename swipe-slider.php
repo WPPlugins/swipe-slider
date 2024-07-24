@@ -3,7 +3,7 @@
  * Plugin Name:			Swipe Slider
  * Plugin URI:			https://pluginenvision.com/plugins/swipe-slider
  * Description:			Make dynamic slider for your gutenberg editor.
- * Version:				0.01
+ * Version:				0.02
  * Requires at least:	6.2
  * Requires PHP:		7.2
  * Author:				Plugin Envision
@@ -16,7 +16,7 @@
 
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
-define( 'EVSS_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '0.01' );
+define( 'EVSS_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '0.02' );
 define( 'EVSS_DIR_URL', plugin_dir_url( __FILE__ ) );
 define( 'EVSS_DIR_PATH', plugin_dir_path( __FILE__ ) );
 

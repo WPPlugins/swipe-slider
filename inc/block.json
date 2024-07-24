@@ -4,7 +4,7 @@
 	"name": "evb/slider",
 	"title": "Swipe Slider",
 	"description": "Make dynamic slider",
-	"version": "0.01",
+	"version": "0.02",
 	"category": "widgets",
 	"keywords": [
 		"carousel",
@@ -15,21 +15,29 @@
 	"attributes": {
 		"align": {
 			"type": "string",
-			"default": ""
+			"default": "wide"
 		},
 		"slides": {
 			"type": "array",
 			"default": [
 				{
-					"background": "background-color: #495057;",
+					"background": "background: url('https://i.ibb.co/xL9ZL30/nature-with-water-drop-1.jpg') center center / cover no-repeat;",
 					"content": ""
 				},
 				{
-					"background": "background-color: #495057;",
+					"background": "background: url('https://i.ibb.co/KrDT86S/nature-with-water-drop-2.jpg') center center / cover no-repeat;",
 					"content": ""
 				},
 				{
-					"background": "background-color: #495057;",
+					"background": "background: url('https://i.ibb.co/TwXDZT1/nature-with-water-drop-3.jpg') center center / cover no-repeat;",
+					"content": ""
+				},
+				{
+					"background": "background: url('https://i.ibb.co/JtLPp1x/nature-with-water-drop-4.jpg') center center / cover no-repeat;",
+					"content": ""
+				},
+				{
+					"background": "background: url('https://i.ibb.co/ZGLgwPJ/nature-with-water-drop-5.jpg') center center / cover no-repeat;",
 					"content": ""
 				}
 			]
@@ -59,22 +67,21 @@
 			"default": {
 				"dir": "ltr",
 				"direction": "horizontal",
-				"slidesPerView": 1,
-				"spaceBetween": 15,
-				"breakpoints": [
-					{
-						"point": 481,
+				"breakpoints": {
+					"0": {
+						"slidesPerView": 1,
+						"spaceBetween": 15
+					},
+					"481": {
 						"slidesPerView": 2,
 						"spaceBetween": 20
 					},
-					{
-						"point": 769,
+					"961": {
 						"slidesPerView": 3,
 						"spaceBetween": 30
 					}
-				],
+				},
 				"centeredSlides": false,
-				"autoHeight": false,
 				"initialSlide": 0,
 				"grabCursor": false,
 				"slideToClickedSlide": false,
@@ -161,6 +168,7 @@
 					"progressbarOpposite": false
 				},
 				"autoplay": {
+					"enabled": false,
 					"delay": 3000,
 					"pauseOnMouseEnter": false,
 					"disableOnInteraction": true,

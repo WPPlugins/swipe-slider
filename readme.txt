@@ -1,10 +1,10 @@
-=== Swipe Slider ===
+=== Swipe Slider - Make dynamic slider with solid, gradient, or image background ===
 Contributors: pluginenvision
 Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, multi background slider, interactive slider
 Requires at least: 6.2+
-Tested up to: 6.5.3
-Stable tag: 0.01
+Tested up to: 6.6.1
+Stable tag: 0.02
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -39,7 +39,6 @@ Download Swipe Slider today and take your website to the next level!
 - **Responsive Design**: Customize slider height, column count, and gap for desktop, tablet, and mobile devices. Guarantee a flawless user experience across all devices!
 - **Multi-Background Options**: Choose from solid colors, gradients, or images to create unique backgrounds for each slide. Make your sliders stand out with diverse and visually appealing backgrounds!
 - **Unlimited Content**: Add any type of content to your slides, including text, videos, images, buttons, and more. Craft engaging and informative sliders that perfectly suit your needs!
-
 
 
 = How to use =
@@ -95,11 +94,18 @@ At the moment, there is no premium version available.
 
 == Changelog ==
 
-= 0.01 =
-* Initial Release
-
-
-== Upgrade Notice ==
+= 0.02 =
+* Add Slides per view and Space between.
 
 = 0.01 =
-* Initial Release
+* Initial Release.
+
+
+== External Resources ==
+
+= Demo Images =
+- https://i.ibb.co/xL9ZL30/nature-with-water-drop-1.jpg
+- https://i.ibb.co/KrDT86S/nature-with-water-drop-2.jpg
+- https://i.ibb.co/TwXDZT1/nature-with-water-drop-3.jpg
+- https://i.ibb.co/JtLPp1x/nature-with-water-drop-4.jpg
+- https://i.ibb.co/ZGLgwPJ/nature-with-water-drop-5.jpg
