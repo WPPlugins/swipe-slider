@@ -4,7 +4,7 @@
 	"name": "evb/slider",
 	"title": "Swipe Slider",
 	"description": "Make dynamic slider",
-	"version": "0.02",
+	"version": "0.03",
 	"category": "widgets",
 	"keywords": [
 		"carousel",
@@ -22,23 +22,43 @@
 			"default": [
 				{
 					"background": "background: url('https://i.ibb.co/xL9ZL30/nature-with-water-drop-1.jpg') center center / cover no-repeat;",
-					"content": ""
+					"content": "",
+					"contentStyle": {
+						"color": "",
+						"bg": "background-color: #0000;"
+					}
 				},
 				{
 					"background": "background: url('https://i.ibb.co/KrDT86S/nature-with-water-drop-2.jpg') center center / cover no-repeat;",
-					"content": ""
+					"content": "",
+					"contentStyle": {
+						"color": "",
+						"bg": "background-color: #0000;"
+					}
 				},
 				{
 					"background": "background: url('https://i.ibb.co/TwXDZT1/nature-with-water-drop-3.jpg') center center / cover no-repeat;",
-					"content": ""
+					"content": "",
+					"contentStyle": {
+						"color": "",
+						"bg": "background-color: #0000;"
+					}
 				},
 				{
 					"background": "background: url('https://i.ibb.co/JtLPp1x/nature-with-water-drop-4.jpg') center center / cover no-repeat;",
-					"content": ""
+					"content": "",
+					"contentStyle": {
+						"color": "",
+						"bg": "background-color: #0000;"
+					}
 				},
 				{
 					"background": "background: url('https://i.ibb.co/ZGLgwPJ/nature-with-water-drop-5.jpg') center center / cover no-repeat;",
-					"content": ""
+					"content": "",
+					"contentStyle": {
+						"color": "",
+						"bg": "background-color: #0000;"
+					}
 				}
 			]
 		},
@@ -47,26 +67,24 @@
 			"default": {
 				"width": {
 					"desktop": "100%",
-					"tablet": "100%",
-					"mobile": "100%"
+					"tablet": "",
+					"mobile": ""
 				},
 				"height": {
 					"desktop": "350px",
-					"tablet": "300px",
-					"mobile": "250px"
+					"tablet": "",
+					"mobile": ""
 				},
 				"align": {
 					"desktop": "center",
-					"tablet": "center",
-					"mobile": "center"
+					"tablet": "",
+					"mobile": ""
 				}
 			}
 		},
 		"options": {
 			"type": "object",
 			"default": {
-				"dir": "ltr",
-				"direction": "horizontal",
 				"breakpoints": {
 					"0": {
 						"slidesPerView": 1,
@@ -81,15 +99,25 @@
 						"spaceBetween": 30
 					}
 				},
+				"dir": "ltr",
+				"direction": "horizontal",
 				"centeredSlides": false,
 				"initialSlide": 0,
 				"grabCursor": false,
 				"slideToClickedSlide": false,
-				"loop": false,
-				"rewind": false,
 				"effect": "slide",
 				"fadeEffect": {
 					"crossFade": false
+				},
+				"cubeEffect": {
+					"slideShadows": true,
+					"shadow": true,
+					"shadowOffset": 20,
+					"shadowScale": 0.94
+				},
+				"flipEffect": {
+					"slideShadows": true,
+					"limitRotation": true
 				},
 				"coverflowEffect": {
 					"slideShadows": true,
@@ -98,16 +126,6 @@
 					"scale": 1,
 					"stretch": 0,
 					"modifier": 1
-				},
-				"flipEffect": {
-					"slideShadows": true,
-					"limitRotation": true
-				},
-				"cubeEffect": {
-					"slideShadows": true,
-					"shadow": true,
-					"shadowOffset": 20,
-					"shadowScale": 0.94
 				},
 				"cardsEffect": {
 					"slideShadows": true,
@@ -154,6 +172,19 @@
 					"shadowPerProgress": false
 				},
 				"speed": 300,
+				"loop": {
+					"mode": "disabled",
+					"addBlankSlides": false,
+					"additionalSlides": 0
+				},
+				"autoplay": {
+					"enabled": false,
+					"delay": 3000,
+					"pauseOnMouseEnter": false,
+					"disableOnInteraction": true,
+					"reverseDirection": false,
+					"stopOnLastSlide": false
+				},
 				"navigation": {
 					"enabled": true,
 					"hideOnClick": false
@@ -166,14 +197,6 @@
 					"dynamicBullets": false,
 					"dynamicMainBullets": 1,
 					"progressbarOpposite": false
-				},
-				"autoplay": {
-					"enabled": false,
-					"delay": 3000,
-					"pauseOnMouseEnter": false,
-					"disableOnInteraction": true,
-					"reverseDirection": false,
-					"stopOnLastSlide": false
 				},
 				"scrollbar": {
 					"enabled": false,
@@ -194,7 +217,7 @@
 				"keyboard": {
 					"enabled": false,
 					"onlyInViewport": true,
-					"pageUpDown": true
+					"pageUpDown": false
 				},
 				"mousewheel": {
 					"enabled": false,
@@ -216,6 +239,45 @@
 					"limitToOriginalSize": false
 				}
 			}
+		},
+		"design": {
+			"type": "object",
+			"default": {
+				"slide": {
+					"padding": "0px 0px 0px 0px"
+				},
+				"content": {
+					"textAlign": "left",
+					"verticalAlign": "start",
+					"padding": "15px 15px 15px 15px"
+				},
+				"creative": {
+					"preset": "default"
+				},
+				"navigation": {
+					"icon": "chevron",
+					"iconSize": 44,
+					"placement": "inside",
+					"position": "center",
+					"color": "#5465ff"
+				},
+				"pagination": {
+					"placement": "inside",
+					"side": "bottom",
+					"position": "center",
+					"width": "8px",
+					"height": "8px",
+					"radius": "50%",
+					"gap": "8px",
+					"color": "#333",
+					"background": "#fff"
+				},
+				"scrollbar": {
+					"position": "end",
+					"trackColor": "#0000001a",
+					"thumbColor": "#00000080"
+				}
+			}
 		}
 	},
 	"supports": {
@@ -226,9 +288,16 @@
 		"html": false
 	},
 	"example": {
-		"attributes": {
-			"preview": true
-		}
+		"attributes": {}
 	},
-	"editorScript": "file:../dist/editor.js"
+	"editorScript": "file:../dist/editor.js",
+	"editorStyle": "file:../dist/editor.css",
+	"style": "file:../dist/style.css",
+	"render": "file:./render.php",
+	"viewScript": [
+		"file:../dist/script.js",
+		"react",
+		"react-dom",
+		"wp-util"
+	]
 }

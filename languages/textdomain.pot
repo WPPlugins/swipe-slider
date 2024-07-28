@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Swipe Slider 0.02\n"
+"Project-Id-Version: Swipe Slider 0.03\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/swipe-slider-pro\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-05-27T00:35:45+00:00\n"
+"POT-Creation-Date: 2024-07-28T02:28:17+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.9.0\n"
 "X-Domain: swipe-slider\n"
@@ -23,7 +23,7 @@ msgid "https://pluginenvision.com/plugins/swipe-slider"
 msgstr ""
 
 #. Description of the plugin
-msgid "Make dynamic slider for your gutenberg editor."
+msgid "Make dynamic slider with solid, gradient, or image background."
 msgstr ""
 
 #. Author of the plugin
@@ -35,68 +35,841 @@ msgid "https://pluginenvision.com"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1240
+#: dist/editor.js:1448
 msgid "GENERAL"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1246
+#: dist/editor.js:1449
+msgid "OPTIONS"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1450
+msgid "STYLE"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1453
+msgid "Previous Slide"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1454
+msgid "Next Slide"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1458
+#: dist/editor.js:1537
 msgid "Left"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1247
+#: dist/editor.js:1459
+#: dist/editor.js:1517
 msgid "Center"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1248
+#: dist/editor.js:1460
+#: dist/editor.js:1535
 msgid "Right"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1659
+#: dist/editor.js:1464
+#: dist/editor.js:2432
+#: dist/editor.js:2510
+msgid "Color"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1465
+msgid "Gradient"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1466
+msgid "Image"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1470
+msgid "Left to Right"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1471
+msgid "Right to Left"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1474
+msgid "Horizontal"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1475
+msgid "Vertical"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1478
+msgid "Disabled"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1479
+#: dist/editor.js:2351
+msgid "Loop"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1480
+msgid "Rewind"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1483
+msgid "Slide"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1484
+msgid "Fade"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1485
+msgid "Cube"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1486
+msgid "Flip"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1487
+msgid "Coverflow"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1488
+msgid "Cards"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1489
+msgid "Creative"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1493
+msgid "chevron"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1494
+msgid "angle"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1495
+msgid "angles"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1496
+msgid "arrow"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1497
+msgid "arrowLong"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1498
+msgid "circleArrowFill"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1499
+msgid "circleFill"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1500
+msgid "circle"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1501
+msgid "long"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1502
+msgid "caret"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1503
+msgid "squareCaret"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1504
+msgid "squareCaretFill"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1505
+msgid "circleChevron"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1506
+msgid "play"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1507
+msgid "forward"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1511
+msgid "Inside"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1512
+msgid "Outside"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1516
+#: dist/editor.js:1522
+msgid "Start(Top/Left)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1518
+#: dist/editor.js:1523
+msgid "End(Bottom/Right)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1527
+msgid "Bullets"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1528
+msgid "Background"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1529
+msgid "Number"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1530
+msgid "Progressbar"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1531
+msgid "Fraction"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1534
+msgid "Top"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1536
+msgid "Bottom"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1540
+msgid "Default"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1541
+msgid "Preset 1"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1542
+msgid "Preset 2"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1543
+msgid "Preset 3"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1544
+msgid "Preset 4"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1545
+msgid "Preset 5"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1546
+msgid "Preset 6"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1906
 msgid "Manage Slides"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1664
+#: dist/editor.js:1916
 msgid "Background:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1674
+#: dist/editor.js:1927
 msgid "Add Content"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1709
+#: dist/editor.js:1927
+msgid "Update Content"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1931
+msgid "Content may not be styled properly in editor. Please visit the front view."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1933
+msgid "Content Color"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:1938
+msgid "Content Background:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2047
 msgid "Layout"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1711
+#: dist/editor.js:2049
+#: dist/editor.js:2499
 msgid "Width"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1716
+#: dist/editor.js:2054
 msgid "Height"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1722
+#: dist/editor.js:2060
 msgid "Align"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1730
+#: dist/editor.js:2069
 msgid "Slides Per View"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:1735
+#: dist/editor.js:2076
 msgid "Space Between Slides (px)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2158
+msgid "Common"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2159
+msgid "Language Direction"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2161
+msgid "Slide Direction"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2164
+msgid "Centered Slides"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2165
+msgid "Make active slide centered. Make sure have minimum slides per view"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2168
+msgid "Initial Slide"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2170
+msgid "Grab Cursor"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2196
+msgid "Effects"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2197
+msgid "Effect"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2198
+msgid "Slides per view will 1 if the effect is 'fade, cube, flip, cards, or creative' effect."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2200
+msgid "Cross Fade"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2205
+msgid "Main Shadow"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2208
+msgid "Main Shadow Offset (px)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2210
+msgid "Main Shadow Scale"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2217
+msgid "Limit Rotation"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2218
+msgid "Limit edge slides rotation."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2224
+msgid "Depth (px)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2226
+msgid "Rotate (deg)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2228
+#: dist/editor.js:2329
+msgid "Scale"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2230
+msgid "Stretch (px)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2232
+msgid "Effect Multiplier"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2238
+msgid "Rotate"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2240
+msgid "Rotate Angle (deg)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2242
+msgid "Offset Distance (deg)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2245
+msgid "Slide Transition/Speed (ms)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2248
+msgid "Preset"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2275
+msgid "Slide Shadows"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2290
+msgid "Translate X"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2296
+msgid "Translate Y"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2302
+msgid "Translate Z"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2309
+msgid "Rotate X"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2315
+msgid "Rotate Y"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2321
+msgid "Rotate Z"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2327
+msgid "Opacity"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2331
+msgid "Shadow"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2334
+msgid "Origin"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2352
+msgid "Mode"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2353
+msgid "Loops enables continuous loop mode."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2354
+msgid "Rewind enable reverse slide navigation feature."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2378
+msgid "Autoplay"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2379
+#: dist/editor.js:2416
+#: dist/editor.js:2457
+#: dist/editor.js:2534
+#: dist/editor.js:2569
+#: dist/editor.js:2605
+#: dist/editor.js:2630
+msgid "Enable"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2381
+msgid "Autoplay will not work in backend/editor."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2384
+msgid "Delay (ms)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2386
+msgid "Pause on Mouse Enter"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2388
+msgid "Disable on Interaction"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2389
+msgid "Autoplay will not be disabled after user interactions (swipes), it will be restarted every time after interaction"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2391
+msgid "Reverse Direction"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2393
+msgid "Stop on Last Slide"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2394
+msgid "Autoplay will be stopped when it reaches last slide (has no effect in loop mode)"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2415
+msgid "Navigation"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2419
+#: dist/editor.js:2460
+msgid "Hide On Click"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2420
+msgid "Toggle Navigation visibility after click on Slider Container. Will not work in backend/editor."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2423
+msgid "Icon"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2426
+msgid "Icon Size"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2428
+msgid "Placement"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2430
+#: dist/editor.js:2546
+msgid "Position"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2456
+msgid "Pagination"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2461
+msgid "Toggle Pagination visibility after click on Slider Container. Will not work in backend/editor."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2463
+msgid "Type"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2466
+msgid "Clickable"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2468
+msgid "Dynamic Bullets"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2470
+msgid "Dynamic Main Bullets"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2474
+msgid "Side"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2504
+msgid "Radius"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2506
+msgid "Gap"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2512
+msgid "Background Color"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2533
+msgid "Scrollbar"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2537
+msgid "Draggable"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2540
+msgid "Snap on Release"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2541
+msgid "Snap slider position to slides when you release scrollbar"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2544
+msgid "Hide after Interaction"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2548
+msgid "Track Color"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2550
+msgid "Thumb Color"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2568
+msgid "Free Mode"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2571
+msgid "Free Mode allows the slider to move freely without snapping to slides."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2572
+msgid "Free Mode will not work in backend/editor."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2575
+msgid "Sticky"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2576
+msgid "Sticky enable snap to slides positions."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2578
+msgid "Momentum"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2579
+msgid "Enable to keep moving the slide for a while after you release it."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2581
+msgid "Momentum Ratio"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2604
+msgid "Keyboard Control"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2608
+msgid "Only in Viewport"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2609
+msgid "Control when currently in viewport."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2629
+msgid "Mousewheel Control"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2633
+msgid "Force to Axis"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2634
+msgid "Enable to force mousewheel swipes to axis. So in horizontal mode mousewheel will work only with horizontal mousewheel scrolling, and only with vertical scrolling in vertical mode."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2636
+msgid "Invert scrolling"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2637
+msgid "Invert scrolling direction."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2639
+msgid "Release on Edges"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2640
+msgid "Will release mousewheel event and allow page scrolling when swiper is on edge positions."
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2642
+msgid "Sensitivity"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:2684
+msgid "Content"
 msgstr ""
 
 #: inc/block.json

@@ -1,10 +1,10 @@
 === Swipe Slider - Make dynamic slider with solid, gradient, or image background ===
-Contributors: pluginenvision
+Contributors: pluginenvision, freemius
 Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, multi background slider, interactive slider
 Requires at least: 6.2+
 Tested up to: 6.6.1
-Stable tag: 0.02
+Stable tag: 0.03
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -32,18 +32,71 @@ Swipe Slider is the perfect solution for:
 Download Swipe Slider today and take your website to the next level!
 
 
-**[Demos](https://pluginenvision.com/plugins/swipe-slider/)**
+**[Demos](https://pluginenvision.com/plugins/swipe-slider/) | [Buy Pro](https://pluginenvision.com/plugins/swipe-slider/#plans)**
 
 
-= Features =
-- **Responsive Design**: Customize slider height, column count, and gap for desktop, tablet, and mobile devices. Guarantee a flawless user experience across all devices!
-- **Multi-Background Options**: Choose from solid colors, gradients, or images to create unique backgrounds for each slide. Make your sliders stand out with diverse and visually appealing backgrounds!
-- **Unlimited Content**: Add any type of content to your slides, including text, videos, images, buttons, and more. Craft engaging and informative sliders that perfectly suit your needs!
+= Swipe Slider Features =
+👉 **Responsive Design**: Adjust slider height, column count, and gaps for desktop, tablet, and mobile devices, ensuring a seamless user experience across all devices.
+
+👉 **Multi-Background Options**: Customize each slide with solid colors, gradients, or images to create visually appealing backgrounds.
+
+👉 **Unlimited Content**: Add text, headings, buttons, and more to your slides for engaging and informative content.
+
+👉 **Slide Direction**: Configure slide and language direction.
+
+👉 **Initial Slide**: Set the starting slide for your slider.
+
+👉 **Effects**: Choose from Slide, Fade, and Creative effects with customizable options.
+
+👉 **Transition Speed**: Control slide transition speed for smooth animations.
+
+👉 **Looping**: Enable looping or rewinding of slides.
+
+👉 **Autoplay**: Set autoplay with delay, reverse direction, and stop on the last slide.
+
+👉 **Navigation**: Customize navigation buttons/icons with adjustable sizes.
+
+👉 **Pagination**: Configure pagination with bullets, progress bars, fractions, dynamic bullets, and customizable sizes, radii, gaps, and colors.
+
+👉 **Scrollbar**: Add a draggable scrollbar with snap-on release and customizable colors.
+
+👉 **Free Mode**: Enable Free Mode with Sticky and Momentum options.
+
+👉 **Keyboard Control**: Navigate the slider using keyboard arrow keys with viewport checks.
+
+👉 **Mousewheel Control**: Control the slider using the mousewheel with force-to-axis options.
 
 
-= How to use =
-- Begin by installing the Block plugin.
-- Add the Block from the "Widgets" block category within the Gutenberg Editor.
+= Swipe Slider PRO Features =
+
+👉 **Money-Back Guarantee**: 14 days (7 days for monthly pricing).
+
+👉 **Advanced Slider Effects**: Cube, Flip, Coverflow, and Cards for dynamic presentations.
+
+👉 **Creative Effect Presets**: Unique slider effects to captivate users.
+
+👉 **Autoplay**: Pause on mouse enter and disable on interaction options.
+
+👉 **Navigation Customization**: Hide on click, arrow icons, placement, and position.
+
+👉 **Pagination Options**: Background or number type, hide on click, side options.
+
+👉 **Scrollbar Settings**: Hide after interaction, and adjustable position.
+
+👉 **Free Mode Control**: Customize momentum ratio.
+
+👉 **Mousewheel Options**: Invert scrolling, release on edges, sensitivity settings.
+
+👉 **Centered Sliders**: Enhanced visual focus for active slide.
+
+👉 **Grab Cursor**: Improved user interaction to slide.
+
+**[Get the Pro Now](https://pluginenvision.com/plugins/swipe-slider/#plans)**
+
+
+= How to use Swipe Slide =
+- Begin by installing the **Swipe Slider** plugin.
+- Add the **Swipe Slider** from the **Widgets** block category within the Gutenberg Editor.
 - Customize block settings from the settings sidebar on the right.
 - Enjoy!
 
@@ -51,7 +104,7 @@ Download Swipe Slider today and take your website to the next level!
 
 
 = Feedback =
-- Did you find this plugin helpful or have any concerns? Do you have a feature request? [Please share your feedback with us](mailto:support@pluginenvision.com 'Send feedback')
+- Did you find this plugin helpful or have any concerns? Do you have a feature request? [Please share your feedback with us](https://pluginenvision.com/contact 'Send feedback')
 
 
 == Installation ==
@@ -94,7 +147,10 @@ At the moment, there is no premium version available.
 
 == Changelog ==
 
-= 0.02 =
+= 0.03 - 27th Jul 24 =
+* Add Multiple Slider Options
+
+= 0.02 - 27th May 24 =
 * Add Slides per view and Space between.
 
 = 0.01 =
