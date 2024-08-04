@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, multi background slider, interactive slider
 Requires at least: 6.2+
 Tested up to: 6.6.1
-Stable tag: 0.03
+Stable tag: 0.04
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -56,7 +56,7 @@ Download Swipe Slider today and take your website to the next level!
 
 👉 **Navigation**: Customize navigation buttons/icons with adjustable sizes.
 
-👉 **Pagination**: Configure pagination with bullets, progress bars, fractions, dynamic bullets, and customizable sizes, radii, gaps, and colors.
+👉 **Pagination**: Configure pagination with bullets, progressbar, fraction, dynamic bullets, and customizable sizes, radius, gaps, and colors.
 
 👉 **Scrollbar**: Add a draggable scrollbar with snap-on release and customizable colors.
 
@@ -64,7 +64,7 @@ Download Swipe Slider today and take your website to the next level!
 
 👉 **Keyboard Control**: Navigate the slider using keyboard arrow keys with viewport checks.
 
-👉 **Mousewheel Control**: Control the slider using the mousewheel with force-to-axis options.
+👉 **Mousewheel Control**: Control the slider using the mousewheel with Force to Axis options.
 
 
 = Swipe Slider PRO Features =
@@ -83,9 +83,9 @@ Download Swipe Slider today and take your website to the next level!
 
 👉 **Scrollbar Settings**: Hide after interaction, and adjustable position.
 
-👉 **Free Mode Control**: Customize momentum ratio.
+👉 **Free Mode Control**: Customize momentum ratio for the Free Mode.
 
-👉 **Mousewheel Options**: Invert scrolling, release on edges, sensitivity settings.
+👉 **Mousewheel Options**: Invert scrolling, Release on Edges, Sensitivity options.
 
 👉 **Centered Sliders**: Enhanced visual focus for active slide.
 
@@ -146,6 +146,9 @@ At the moment, there is no premium version available.
 
 
 == Changelog ==
+
+= 0.04 - 4th Aug 24 =
+* Slide and Content Style
 
 = 0.03 - 27th Jul 24 =
 * Add Multiple Slider Options
