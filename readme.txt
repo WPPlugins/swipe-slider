@@ -1,21 +1,23 @@
 === Swipe Slider - Make dynamic slider with solid, gradient, or image background ===
-Contributors: pluginenvision, freemius
+Contributors: pluginenvision
 Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, multi background slider, interactive slider
 Requires at least: 6.2+
 Tested up to: 6.6.1
-Stable tag: 0.04
+Stable tag: 0.05
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Swipe through beautiful sliders! Add images, videos, or text. Choose solid, gradient, or image backgrounds. Effortless & mobile-friendly!
+Swipe through beautiful sliders! Add images, or text. Choose solid, gradient, or image backgrounds. Effortless & mobile-friendly!
 
 == Description ==
 
+### 🤝 **[See Demos](https://pluginenvision.com/plugins/swipe-slider/) | [Buy Now](https://pluginenvision.com/plugins/swipe-slider/#plans)** 🤝
+
 Transform your website with Swipe Slider, the all-in-one WordPress plugin for creating stunning & interactive sliders in minutes!
 
-Effortlessly swipe through captivating images, videos, or content. Swipe Slider empowers you to design & customize your sliders with ease.
+Effortlessly swipe through captivating images, or content. Swipe Slider empowers you to design & customize your sliders with ease.
 
 Choose from solid, gradient, or image backgrounds to perfectly match your website's aesthetic. Insert any content you desire - text, buttons, forms, and more!
 
@@ -30,9 +32,6 @@ Swipe Slider is the perfect solution for:
 - **Businesses & marketers**: Make a lasting impression with interactive sliders.
 
 Download Swipe Slider today and take your website to the next level!
-
-
-**[Demos](https://pluginenvision.com/plugins/swipe-slider/) | [Buy Pro](https://pluginenvision.com/plugins/swipe-slider/#plans)**
 
 
 = Swipe Slider Features =
@@ -69,7 +68,7 @@ Download Swipe Slider today and take your website to the next level!
 
 = Swipe Slider PRO Features =
 
-👉 **Money-Back Guarantee**: 14 days (7 days for monthly pricing).
+👉 **Money-Back Guarantee**: 14 days 100% satisfaction guarantee.
 
 👉 **Advanced Slider Effects**: Cube, Flip, Coverflow, and Cards for dynamic presentations.
 
@@ -146,6 +145,9 @@ At the moment, there is no premium version available.
 
 
 == Changelog ==
+
+= 0.05 - 4th Aug 24 =
+* Add Columns, Grid, Group in content
 
 = 0.04 - 4th Aug 24 =
 * Slide and Content Style
