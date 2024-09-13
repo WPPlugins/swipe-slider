@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Swipe Slider 0.05\n"
+"Project-Id-Version: Swipe Slider 0.06\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/swipe-slider-pro\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-08-17T02:32:05+00:00\n"
+"POT-Creation-Date: 2024-09-13T17:28:48+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.9.0\n"
 "X-Domain: swipe-slider\n"
@@ -52,18 +52,6 @@ msgstr ""
 
 #: build/editor.js:1
 msgid "Next Slide"
-msgstr ""
-
-#: build/editor.js:1
-msgid "Left"
-msgstr ""
-
-#: build/editor.js:1
-msgid "Center"
-msgstr ""
-
-#: build/editor.js:1
-msgid "Right"
 msgstr ""
 
 #: build/editor.js:1
@@ -207,6 +195,10 @@ msgid "Start(Top/Left)"
 msgstr ""
 
 #: build/editor.js:1
+msgid "Center"
+msgstr ""
+
+#: build/editor.js:1
 msgid "End(Bottom/Right)"
 msgstr ""
 
@@ -235,7 +227,15 @@ msgid "Top"
 msgstr ""
 
 #: build/editor.js:1
+msgid "Right"
+msgstr ""
+
+#: build/editor.js:1
 msgid "Bottom"
+msgstr ""
+
+#: build/editor.js:1
+msgid "Left"
 msgstr ""
 
 #: build/editor.js:1
