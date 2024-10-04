@@ -1,10 +1,10 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
-  "apiVersion": 3,
+  "apiVersion": 2,
   "name": "evb/slider",
   "title": "Swipe Slider",
   "description": "Make dynamic slider",
-  "version": "0.06",
+  "version": "0.07",
   "category": "widgets",
   "keywords": [
     "carousel",
@@ -16,6 +16,10 @@
     "align": {
       "type": "string",
       "default": "wide"
+    },
+    "clientId": {
+      "type": "string",
+      "default": ""
     },
     "slides": {
       "type": "array",
@@ -244,7 +248,9 @@
       "type": "object",
       "default": {
         "slide": {
-          "padding": ""
+          "padding": "",
+          "border": [],
+          "radius": ""
         },
         "content": {
           "maxWidth": "100%",
