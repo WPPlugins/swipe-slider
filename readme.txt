@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, multi background slider, interactive slider
 Requires at least: 6.2+
 Tested up to: 6.6.2
-Stable tag: 0.08
+Stable tag: 0.09
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -49,7 +49,7 @@ Download Swipe Slider today and take your website to the next level!
 
 👉 **Effects**: Choose from Slide, Fade, and Creative effects with customizable options.
 
-👉 **Transition Speed**: Control slide transition speed for smooth animations.
+👉 **Transition**: Control slide transition speed and timing function for smooth animations.
 
 👉 **Looping**: Enable looping or rewinding of slides.
 
@@ -75,6 +75,8 @@ Download Swipe Slider today and take your website to the next level!
 👉 **Premium Patterns/Presets**: Unlock professionally crafted patterns designed for dynamic, high-impact presentations.
 
 👉 **Advanced Slider Effects**: Cube, Flip, Coverflow, and Cards for dynamic presentations.
+
+👉 **Transition**: More timing function for transition effect.
 
 👉 **Creative Effect Presets**: Unique slider effects to captivate users.
 
@@ -149,6 +151,9 @@ At the moment, there is no premium version available.
 
 
 == Changelog ==
+
+= 0.09 - 18th Oct 24 =
+* Transition timing function.
 
 = 0.08 - 11th Oct 24 =
 * Import Patterns/Presets.

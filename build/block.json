@@ -4,7 +4,7 @@
   "name": "evb/slider",
   "title": "Swipe Slider",
   "description": "Make dynamic slider",
-  "version": "0.08",
+  "version": "0.09",
   "category": "widgets",
   "keywords": [
     "carousel",
@@ -176,6 +176,7 @@
           "shadowPerProgress": false
         },
         "speed": 300,
+        "timingFunction": "cubic-bezier(0.25, 0.1, 0.25, 1.0)",
         "loop": {
           "mode": "disabled",
           "addBlankSlides": false,
