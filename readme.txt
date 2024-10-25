@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, multi background slider, interactive slider
 Requires at least: 6.2+
 Tested up to: 6.6.2
-Stable tag: 0.09
+Stable tag: 0.10
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -140,9 +140,6 @@ After adding the block, you'll see the appearance of a right sidebar that allows
 = Where can I get support for this plugin? =
 You can post your questions on the [support forum here](https://wordpress.org/support/plugin/swipe-slider).
 
-= Is there a premium version available? =
-At the moment, there is no premium version available.
-
 
 == Screenshots ==
 
@@ -151,6 +148,9 @@ At the moment, there is no premium version available.
 
 
 == Changelog ==
+
+= 0.10 - 25th Oct 24 =
+* Update SDK.
 
 = 0.09 - 18th Oct 24 =
 * Transition timing function.
