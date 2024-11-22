@@ -3,7 +3,7 @@
  * Plugin Name:			Swipe Slider
  * Plugin URI:			https://pluginenvision.com/plugins/swipe-slider
  * Description:			Make dynamic slider with solid, gradient, or image background.
- * Version:				0.10
+ * Version:				0.11
  * Requires at least:	6.2
  * Requires PHP:		7.2
  * Author:				Plugin Envision
@@ -29,7 +29,7 @@ if( function_exists( 'evss_fs' ) ){
 		}
 	} );
 }else{
-	define( 'EVSS_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '0.10' );
+	define( 'EVSS_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '0.11' );
 	define( 'EVSS_DIR_URL', plugin_dir_url( __FILE__ ) );
 	define( 'EVSS_DIR_PATH', plugin_dir_path( __FILE__ ) );
 	define( 'EVSS_WP_PLUG', EVSS_FREE_SLUG === plugin_basename( __FILE__ ) );
@@ -55,6 +55,7 @@ if( function_exists( 'evss_fs' ) ){
 		class EVSSPlugin{
 			public function __construct(){
 				add_action( 'init', [ $this, 'onInit' ] );
+				add_filter( 'plugin_action_links_' . plugin_basename(__FILE__), [$this, 'pluginActionLinks'] );
 				add_action( 'wp_ajax_evssWusulDekho', [$this, 'evssWusulDekho'] );
 				add_action( 'wp_ajax_nopriv_evssWusulDekho', [$this, 'evssWusulDekho'] );
 				add_action( 'admin_init', [$this, 'registerSettings'] );
@@ -64,6 +65,16 @@ if( function_exists( 'evss_fs' ) ){
 
 			function onInit(){
 				register_block_type( __DIR__ . '/build' );
+			}
+
+			function pluginActionLinks ( $links ) {
+				$acLinks = [];
+
+				if( EVSS_WP_PLUG ){
+					$acLinks[] = "<a href='https://pluginenvision.com/plugins/swipe-slider/#plans' target='_blank' style='font-size: 1.1em; font-weight: bold; color: #5465ff; text-shadow: 1px 1px 1px #eee;'>Get Pro</a>";
+				}
+
+				return array_merge( $links, $acLinks );
 			}
 
 			function registerSettings(){

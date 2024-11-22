@@ -3,8 +3,8 @@ Contributors: pluginenvision, freemius
 Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, multi background slider, interactive slider
 Requires at least: 6.2+
-Tested up to: 6.6.2
-Stable tag: 0.10
+Tested up to: 6.7.1
+Stable tag: 0.11
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -148,6 +148,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 0.11 - 6th Nov 24 =
+* Optimization.
 
 = 0.10 - 25th Oct 24 =
 * Update SDK.
