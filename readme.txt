@@ -2,9 +2,9 @@
 Contributors: pluginenvision, freemius
 Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, multi background slider, interactive slider
-Requires at least: 6.2+
+Requires at least: 6.5+
 Tested up to: 6.7.1
-Stable tag: 0.11
+Stable tag: 0.12
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -32,6 +32,8 @@ Swipe Slider is the perfect solution for:
 - **Businesses & marketers**: Make a lasting impression with interactive sliders.
 
 Download Swipe Slider today and take your website to the next level!
+
+##### 🌟 Unlock More Flexibility! Use the [Blocks to ShortCode](https://pluginenvision.com/plugins/blocks-to-shortcode/) plugin to convert blocks into shortcodes and embed them anywhere! 🚀
 
 
 = Swipe Slider Features =
