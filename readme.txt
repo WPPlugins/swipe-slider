@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, multi background slider, interactive slider
 Requires at least: 6.5+
 Tested up to: 6.7.1
-Stable tag: 0.12
+Stable tag: 0.13
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
