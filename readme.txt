@@ -3,8 +3,8 @@ Contributors: pluginenvision, freemius
 Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, responsive slider, interactive slider
 Requires at least: 6.5+
-Tested up to: 6.7.2
-Stable tag: 0.18
+Tested up to: 6.8.1
+Stable tag: 0.19
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -151,6 +151,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 0.19 - 3rd March 25 =
+* Improve visibility on search
+
 = 0.18 - 22th February 25 =
 * Optimize.
 
@@ -182,10 +185,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Border and radius of the slide.
 
 = 0.06 - 13th Aug 24 =
-* Fix align issues
+* Fix align issues.
 
 = 0.05 - 4th Aug 24 =
-* Add Columns, Grid, Group in content
+* Add Columns, Grid, Group in content.
 
 = 0.04 - 4th Aug 24 =
 * Slide and Content Style.
@@ -194,7 +197,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Add Multiple Slider Options.
 
 = 0.02 - 27th May 24 =
-* Add slides per view and space between them.
+* Add Slides per view and Space between.
 
 = 0.01 =
 * Initial Release.
