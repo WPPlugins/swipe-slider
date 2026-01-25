@@ -3,33 +3,33 @@ Contributors: pluginenvision, freemius
 Donate link: https://www.buymeacoffee.com/pluginenvision
 Tags: block, carousel, content slider, responsive slider, interactive slider
 Requires at least: 6.5+
-Tested up to: 6.8.1
-Stable tag: 0.21
+Tested up to: 6.9
+Stable tag: 0.22
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Swipe through beautiful sliders! Add images, or text. Choose solid, gradient, or image backgrounds. Effortless & mobile-friendly!
+Swipe through beautiful sliders! Add images or text. Choose solid, gradient, or image backgrounds. Effortless & mobile-friendly!
 
 == Description ==
 
-### 🤝 **[See Demos](https://pluginenvision.com/plugins/swipe-slider/) | [Buy Now](https://pluginenvision.com/plugins/swipe-slider/#plans)** 🤝
+### 🤝 [**See Demos**](https://pluginenvision.com/plugins/swipe-slider/) | [**Buy Now**](https://pluginenvision.com/plugins/swipe-slider/#plans) 🤝
 
 Transform your website with Swipe Slider, the all-in-one WordPress plugin for creating stunning & interactive sliders in minutes!
 
 Effortlessly swipe through captivating images, or content. Swipe Slider empowers you to design & customize your sliders with ease.
 
-Choose from solid, gradient, or image backgrounds to perfectly match your website's aesthetic. Insert any content you desire - text, buttons, forms, and more!
+Choose from solid, gradient, or image backgrounds to perfectly match your website's aesthetic. Insert any content you desire, such as text, buttons, forms, and more!
 
-Built for speed & mobile responsiveness, Swipe Slider ensures your website delivers a flawless user experience on any device.
+Built for speed and mobile responsiveness, Swipe Slider ensures your website delivers a flawless user experience on any device.
 
 Boost engagement with interactive features and showcase your content in a visually compelling way.
 
-Swipe Slider is the perfect solution for:
+**Swipe Slider is the perfect solution for:**
 
-- **Photographers & artists**: Showcase your portfolio with stunning visuals.
-- **Bloggers & storytellers**: Captivate your audience with engaging content.
-- **Businesses & marketers**: Make a lasting impression with interactive sliders.
+- **Photographers & Artists**: Showcase your portfolio with stunning visuals.
+- **Bloggers & Storytellers**: Captivate your audience with engaging content.
+- **Businesses & Marketers**: Make a lasting impression with interactive sliders.
 
 Download Swipe Slider today and take your website to the next level!
 
@@ -151,6 +151,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 0.22 - 6th August 25 =
+* Fix Import Presets/Patterns layout issue.
+
 = 0.21 - 25th June 25 =
 * Fix issue.
 
@@ -162,7 +165,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Improve visibility on search.
 
 = 0.18 - 22th February 25 =
-* Optimize.
+* Optimize the plugin.
 
 = 0.17 - 27th January 25 =
 * Update SDK.
